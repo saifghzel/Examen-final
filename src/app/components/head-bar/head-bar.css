@@ -1,0 +1,21 @@
+.head {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 18px 16px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(90deg, rgba(124, 58, 237, 0.18), rgba(59, 130, 246, 0.14));
+  backdrop-filter: blur(12px);
+}
+
+.head h1 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: -0.6px;
+}
+
+.head p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}

@@ -1,0 +1,23 @@
+<div class="wrap">
+  <a routerLink="/" class="back">← Retour</a>
+
+  <div *ngIf="loading" class="state">Chargement...</div>
+
+  <div *ngIf="!loading && book" class="card">
+    <img [src]="coverUrl(book.cover_id)" alt="cover" />
+
+    <div class="info">
+      <h2>{{ book.title }}</h2>
+      <div class="badge">Détails du livre</div>
+
+      <p class="muted">Année : {{ book.first_publish_year || '—' }}</p>
+
+      <div class="block" *ngIf="book.subject && book.subject.length">
+        <h4>Sujets</h4>
+        <p>{{ book.subject.join(', ') }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && !book" class="state">Livre introuvable.</div>
+</div>

@@ -1,0 +1,8 @@
+<section class="search">
+  <input type="text" placeholder="Rechercher par titre..." [(ngModel)]="title" />
+
+  <input type="number" placeholder="Année (ex: 2003)" [(ngModel)]="year" />
+
+  <button (click)="onSearch()">Rechercher</button>
+  <button class="secondary" (click)="onReset()">Réinitialiser</button>
+</section>

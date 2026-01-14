@@ -1,0 +1,19 @@
+<app-search-bar (search)="onSearch($event)" (reset)="onReset()"></app-search-bar>
+
+<div class="state" *ngIf="loading">Chargement...</div>
+
+<div class="grid" *ngIf="!loading">
+  <div class="card" *ngFor="let b of books" (click)="goDetails(b)">
+    <img [src]="coverUrl(b.cover_id)" alt="cover" />
+
+    <div class="info">
+      <h3>{{ b.title }}</h3>
+
+      <p class="muted">
+        {{ b.authors && b.authors.length > 0 ? b.authors[0].name : 'Auteur inconnu' }}
+        •
+        {{ b.first_publish_year || '—' }}
+      </p>
+    </div>
+  </div>
+</div>
